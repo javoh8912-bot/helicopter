@@ -1,0 +1,34 @@
+aircraft,role,speed,agility,armor,firepower,special,special_id,health_lvl1,armor_lvl1,gun_damage_lvl1,missiles_lvl1,bombs_lvl1,special_cooldown_s,max_speed_kmh,coin_price
+Falcon X-1,light,6,7,5,5,6,dash,133,66,14.25,3,2,19.1,278,0
+Viper MK2,interceptor,9,9,3,6,6,overdrive,115,50,15.8,4,2,19.1,323,0
+Raptor Shadow,stealth,8,8,4,6,7,cloak,124,58,15.8,4,2,17.95,308,18000
+Thunderbolt A9,attack,4,3,9,8,7,carpet,169,98,18.9,4,5,17.95,248,26000
+Phantom Edge,multirole,7,7,6,7,6,salvo,142,74,17.35,4,2,19.1,293,32000
+Storm Eagle,heavy,6,5,8,9,7,shockwave,160,90,20.45,5,3,17.95,278,40000
+Nighthawk Prime,bomber,4,4,8,10,9,cluster,160,90,22.0,5,5,15.65,248,52000
+Cyclone VTOL,vtol,5,8,6,6,8,hover,142,74,15.8,4,2,16.8,263,60000
+Titan Gunship,gunship,3,2,10,9,8,barrage,178,106,20.45,5,3,16.8,233,75000
+Aurora Zero,experimental,10,9,7,10,10,lance,151,82,22.0,5,3,14.5,338,110000
+
+upgrade_costs_falcon_x1,engine,armor,guns,missiles,special
+level_1_to_2,396,360,432,324,468
+level_2_to_3,578,526,631,473,683
+level_3_to_4,844,767,921,691,998
+level_4_to_5,1232,1120,1344,1008,1456
+level_5_to_6,1799,1636,1963,1472,2126
+level_6_to_7,2627,2388,2866,2149,3105
+level_7_to_8,3835,3487,4184,3138,4533
+level_8_to_9,5600,5091,6109,4582,6618
+level_9_to_10,8176,7432,8919,6689,9662
+
+mission_rewards_azure_coast,index,type,par_time_s,base_coins,repeat_gems,first_clear_gems
+Wings Over Azure,1,dogfight,138,345,0,6
+Radar Blindspot,2,assault,150,390,0,7
+Carrier Breach,3,boss,260,735,12,14
+Cargo Run,4,escort,131,480,0,9
+Hold the Line,5,survival,135,525,0,10
+Reef Battery,6,assault,174,570,2,11
+Precision Strike,7,bombing,174,615,0,12
+Island Ambush,8,dogfight,186,660,0,13
+Convoy Cover,9,escort,151,705,2,14
+Dreadnought Down,10,boss,260,1050,12,21
